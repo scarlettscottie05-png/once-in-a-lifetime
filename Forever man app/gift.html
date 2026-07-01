@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Gift</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+      margin-top: 50px;
+      background-color: #f3e8ff;
+      color: #4b0082;
+    }
+    h1 { font-size: 32px; color: #6a0dad; }
+    img {
+      margin-top: 30px;
+      max-width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #9b59b6;
+    }
+    #backBtn {
+      margin-top: 40px;
+      padding: 12px 24px;
+      font-size: 18px;
+      background-color: #9b59b6;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    #backBtn:hover {
+      background-color: #6a0dad;
+    }
+
+       img:hover {
+      transform: scale(1.50); /* gentle zoom on hover */
+    }
+  </style>
+</head>
+<body>
+  <h1>Here’s your special gift 💜</h1>
+  <!-- Replace "myphoto.jpg" with your actual image file -->
+  <img src="./Image/IMG_20260701_154113_491.jpg" alt="">
+<br>
+  <!-- Back button -->
+  <button id="backBtn" onclick="location.href='Foreverman.html'">⬅ Back to Main Page</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script>
+    // Confetti burst when page loads
+    window.onload = () => {
+      confetti({
+        particleCount: 200,
+        spread: 100,
+        colors: ['#9b59b6','#dda0dd','#e6e6fa']
+      });
+    };
+  </script>
+</body>
+</html>
